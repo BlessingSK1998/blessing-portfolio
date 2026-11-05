@@ -4,7 +4,7 @@ import ProjectCard from './ProjectCard.jsx'
 import SectionHeading from './SectionHeading.jsx'
 import { ArrowUpRight } from './Icons.jsx'
 
-const MAX_PROJECTS = 8
+const MAX_PROJECTS = 9
 
 export default function Projects() {
   const [filter, setFilter] = useState('all')

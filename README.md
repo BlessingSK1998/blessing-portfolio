@@ -39,7 +39,7 @@ Nearly everything lives in one file: **`src/data/projects.js`**.
 1. Add an entry to `projects`. Set `kind` to `'product'` for a deployed tool or `'analysis'` for an analytical/research project. That controls the badge on the card.
 2. Add one or more `categories` from `FILTERS`. Filters with no matching projects are hidden automatically.
 3. Add images (see below), or set `image: null` to show a clearly labelled illustrative preview.
-4. The grid shows at most eight projects (`MAX_PROJECTS` in `src/components/Projects.jsx`).
+4. The grid shows at most nine projects (`MAX_PROJECTS` in `src/components/Projects.jsx`).
 
 ### Project images
 

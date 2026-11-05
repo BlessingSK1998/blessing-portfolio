@@ -1,6 +1,9 @@
 import { FILTERS, IMAGE_SOURCE_LABELS } from '../data/projects.js'
 import { ArrowUpRight, GitHubIcon } from './Icons.jsx'
 
+// Respects Vite's `base`, so images also load when the site is served from a sub-path (GitHub Pages)
+const BASE = import.meta.env.BASE_URL
+
 const KIND = {
   product: { label: 'Deployed product', className: 'border-mint/30 bg-mint/10 text-mint' },
   analysis: { label: 'Analytical project', className: 'border-amber/30 bg-amber/10 text-amber' },
@@ -96,8 +99,8 @@ function Preview({ project, eager }) {
       <div className={`aspect-[16/10] w-full flex-1 overflow-hidden ${img?.fit === 'contain' ? 'bg-white' : 'bg-ink-2'}`}>
         {img ? (
           <img
-            src={`/projects/${img.base}-1280.webp`}
-            srcSet={`/projects/${img.base}-640.webp 640w, /projects/${img.base}-1280.webp ${img.width}w`}
+            src={`${BASE}projects/${img.base}-1280.webp`}
+            srcSet={`${BASE}projects/${img.base}-640.webp 640w, ${BASE}projects/${img.base}-1280.webp ${img.width}w`}
             sizes="(min-width: 1024px) 50vw, (min-width: 768px) 50vw, 100vw"
             width={img.width}
             height={img.height}

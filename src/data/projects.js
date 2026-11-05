@@ -55,6 +55,21 @@ export const projects = [
     featured: true,
   },
   {
+    id: 'eduwarehouse',
+    title: 'EduWarehouse',
+    kind: 'product',
+    kindNote: 'Data pipeline + live dashboard',
+    summary:
+      'An automated data-engineering pipeline: World Bank, UNESCO UIS and Eurostat education indicators land in DuckDB, are modelled with dbt, pass 32 data-quality tests, and refresh every week through GitHub Actions into a public dashboard.',
+    categories: ['education', 'tools'],
+    tech: ['Python', 'DuckDB', 'dbt', 'GitHub Actions', 'pytest', 'SQL'],
+    github: 'https://github.com/BlessingSK1998/eduwarehouse',
+    live: 'https://blessingsk1998.github.io/eduwarehouse/',
+    liveLabel: 'Open the dashboard',
+    image: { base: 'eduwarehouse', width: 1280, height: 800, source: 'live', fit: 'cover' },
+    featured: true,
+  },
+  {
     id: 'modelmatch',
     title: 'ModelMatch',
     kind: 'product',
