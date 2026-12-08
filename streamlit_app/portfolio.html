@@ -262,5 +262,9 @@ document.addEventListener('pointermove',e=>{const c=e.target.closest&&e.target.c
 document.getElementById('copy').addEventListener('click',async e=>{try{await navigator.clipboard.writeText('blessingsekeramai@gmail.com');e.target.textContent='Copied ✓'}catch(err){const r=document.createRange();r.selectNodeContents(document.getElementById('mail'));const s=getSelection();s.removeAllRanges();s.addRange(r);e.target.textContent='Selected. Press Ctrl/⌘+C'}});
 }
 </script>
+<script>
+// Inside Streamlit's frame, "#section" links resolve against the parent page, so scroll by hand.
+document.addEventListener('click',e=>{const a=e.target.closest('a[href^="#"]');if(!a)return;const t=document.getElementById(a.getAttribute('href').slice(1));if(!t)return;e.preventDefault();t.scrollIntoView({behavior:matchMedia('(prefers-reduced-motion: reduce)').matches?'auto':'smooth'})});
+</script>
 </body>
 </html>
