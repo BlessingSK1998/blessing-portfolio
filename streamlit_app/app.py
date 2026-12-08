@@ -1,6 +1,6 @@
 """Blessing Sekeramavi's portfolio, served on Streamlit Community Cloud.
 
-The whole site (including the walking 3D avatar) lives in portfolio.html.
+The whole site lives in portfolio.html.
 This app just shows it full screen.
 """
 from pathlib import Path
